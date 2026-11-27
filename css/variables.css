@@ -1,0 +1,32 @@
+/* Paleta da identidade da Dra. Pietra Garrido: bege do logo, tinta marrom e nude das fotos */
+:root {
+  --brand: #8a6f5e;
+  --brand-strong: #6e5646;   /* botões: contraste AA com branco */
+  --brand-deep: #54412f;
+  --gold: #d8c7a8;
+  --wine: #3e322a;           /* títulos, tinta do logo */
+  --wine-deep: #2a221d;
+
+  --bg-1: #fbf8f3;
+  --bg-2: #f3ede4;
+  --bg-3: #e8dfd1;
+  --bg-4: #6e5646;
+  --bg-5: #54412f;
+  --bg-6: #3e322a;
+  --bg-7: #2a221d;
+
+  --text: #3a302a;
+  --text-muted: #67594f;
+  --text-on-dark: #faf5ee;
+  --text-on-dark-muted: #e6dccd;
+  --line: #e4dacb;
+
+  --font-title: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(62, 50, 42, .12);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
